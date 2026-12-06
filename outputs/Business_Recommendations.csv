@@ -1,0 +1,9 @@
+Priority,Area,Evidence,Recommended Action,KPI
+1,Aircraft Rotation,38.96% of total delay minutes,Improve aircraft turnaround and rotation planning,Late-aircraft minutes per flight
+2,Carrier Operations,33.90% of total delay minutes,"Improve crew, maintenance and ground coordination",Carrier delay minutes per flight
+3,Air Traffic Coordination,21.72% of total delay minutes,Coordinate scheduling and airport capacity,NAS delay minutes per flight
+4,Airport Performance,"ORD, DFW and ATL contribute 15.39%",Develop airport-specific improvement plans,Airport delay minutes and delay rate
+5,Weather Preparedness,Summer contributes 35.74% of weather delays,Improve weather contingency planning,Weather delay minutes per flight
+6,Schedule Reliability,Highest airline cancellation rate is 3.96%,Review resource availability and schedule feasibility,Weighted cancellation percentage
+7,Performance Monitoring,Absolute counts and rates differ,Develop an operational monitoring dashboard,Monthly weighted disruption metrics
+8,Operational Benchmarking,Differences in reliability and consistency,Investigate practices of high-performing airlines,Disruption rate and annual delay-rate variability

@@ -1,0 +1,15 @@
+Question,Analysis,Result,Evidence
+Q27,Highest contributing delay cause,Late Aircraft Delay,"283,144,335 minutes"
+Q27,Lowest contributing delay cause,Security Delay,"1,265,591 minutes"
+Q28,Late-aircraft contribution,Late Aircraft Delay,38.96%
+Q28,Carrier contribution,Carrier Delay,33.90%
+Q28,NAS contribution,NAS Delay,21.72%
+Q28,Weather contribution,Weather Delay,5.25%
+Q28,Security contribution,Security Delay,0.17%
+Q29,Highest carrier delay airline,Southwest Airlines,"38,863,590 minutes"
+Q29,Highest weather delay airline,SkyWest Airlines,"7,506,303 minutes"
+Q29,Highest NAS delay airline,American Airlines,"20,797,721 minutes"
+Q29,Highest late-aircraft delay airline,Southwest Airlines,"62,491,506 minutes"
+Q30,Highest weather delay airport,Dallas/Fort Worth (DFW),"2,401,515 minutes"
+Q31,Largest overall delay contributor,Late Aircraft Delay,38.96% of total arrival delays
+Q32,Primary delay reduction priority,Late Aircraft Delay,10% hypothetical reduction saves 28.31 million minutes

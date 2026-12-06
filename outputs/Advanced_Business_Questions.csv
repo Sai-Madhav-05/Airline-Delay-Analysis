@@ -1,0 +1,11 @@
+Question,Analysis,Answer,Evidence
+Q33,Flight volume and delayed flights,More flights do not necessarily mean more delays,Airline-level count correlation: 0.9836
+Q34,Absolute counts versus delay percentages,Higher delayed counts can coexist with lower rates,Delta: 13.84%; JetBlue: 24.83%
+Q35,Airport traffic and delay rate,Airport traffic has little linear association with delay rate,Airport rate correlation: 0.0406
+Q36,Airline performance consistency,Delta Air Lines is most consistent among eligible airlines,Lowest standard deviation: 2.14 pp
+Q37,Seasonal weather-related delays,Weather delays are particularly significant during summer,Summer weather contribution: 35.74%
+Q38,Late-aircraft delay burden,Southwest leads absolute burden; Frontier leads relative burden,Southwest: 62.49M minutes; Frontier: 7.91 min/flight
+Q39,Cancellation and delay percentages,Relationship varies by aggregation level,Record: -0.0585; Airline: 0.3793
+Q40,Airport improvement priorities,"Prioritize ORD, DFW and ATL by cumulative delay burden",Combined delay contribution: 15.39%
+Q41,Three largest delay contributors,"Late Aircraft, Carrier and NAS",Combined contribution: 94.58%
+Q42,Operational efficiency recommendations,Implement eight evidence-based operational recommendations,Hypothetical overall reduction: 8.37%

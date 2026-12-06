@@ -1,0 +1,17 @@
+Performance Indicator,Value
+Original Dataset Records,"171,666"
+Cleaned Dataset Records,"171,426"
+Records Removed,240
+Airlines Analyzed,21
+Airports Analyzed,391
+Reporting Months,121
+Total Reported Flights,"62,146,805"
+Total Delayed Flights,"11,375,095"
+Total Cancelled Flights,"1,290,923"
+Total Diverted Flights,"148,007"
+Total Arrival Delay Minutes,"726,758,355"
+Weighted Delay Percentage,18.30%
+Weighted Cancellation Percentage,2.08%
+Weighted Diversion Percentage,0.24%
+Combined Disruption Percentage,20.62%
+Delay Minutes per Reported Flight,11.69

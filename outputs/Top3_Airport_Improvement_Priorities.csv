@@ -1,0 +1,4 @@
+airport,airport_name,total_arriving_flights,total_delayed_flights,total_delay_minutes,total_cancelled_flights,total_diverted_flights,carrier_delay_minutes,weather_delay_minutes,nas_delay_minutes,security_delay_minutes,late_aircraft_delay_minutes,delay_percentage,cancellation_percentage,diversion_percentage,contribution_percentage
+ORD,"Chicago, IL: Chicago O'Hare International",2774102,535940,40507725,80821,7017,11182128,2125411,12612650,38319,14549217,19.319404982224878,2.913411258850612,0.2529467193347613,5.573754291410933
+DFW,"Dallas/Fort Worth, TX: Dallas/Fort Worth International",2588687,481259,36402812,70542,10271,12116070,2401515,7149531,54598,14681098,18.590853200869784,2.7250107873219123,0.3967648464260067,5.008929274710574
+ATL,"Atlanta, GA: Hartsfield-Jackson Atlanta International",3557460,508434,34955219,45104,6953,13326642,1802216,6947595,45632,12833134,14.292051070145554,1.2678708966509813,0.1954484379304335,4.809744361315254

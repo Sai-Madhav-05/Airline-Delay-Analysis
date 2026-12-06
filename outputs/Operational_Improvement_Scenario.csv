@@ -1,0 +1,4 @@
+Delay Cause,Baseline Delay Minutes,Hypothetical Reduction (%),Potential Minutes Saved
+late_aircraft_delay,283144335,10.0,28314433.5
+carrier_delay,246370897,10.0,24637089.700000003
+nas_delay,157823639,5.0,7891181.95

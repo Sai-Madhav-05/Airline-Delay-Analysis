@@ -1,0 +1,7 @@
+Relationship,Analysis Level,Correlation
+Arriving Flights vs Delayed Flights,Monthly Airline-Airport Record,0.9179690767136586
+Cancelled Flights vs Arrival Delay Minutes,Monthly Airline-Airport Record,0.4151289152649864
+Cancellation Percentage vs Delay Percentage,Monthly Airline-Airport Record,-0.058474052110927585
+Airport Volume vs Delay Percentage,All Airports,0.04057049188410578
+Filtered Airport Volume vs Delay Percentage,"Airports with 100,000+ Flights",-0.11358809475595522
+Airport Volume vs Delay Percentage (Spearman),All Airports,0.2626397848088964
